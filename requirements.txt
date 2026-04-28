@@ -8,5 +8,5 @@ wheel
 keyring>=23.13.1
 PyQt5>=5.14.1
 paramiko>=2.12.0
-revpimodio2>=2.5.6
+revpimodio2>=2.8.1
 zeroconf>=0.24.4
